@@ -10,6 +10,27 @@
     }
 }
 
+% Increase staff-to-staff vertical spacing.
+#(define staff-staff-basic-distance 10.5)
+#(define staff-staff-minimum-distance 8.5)
+#(define staff-staff-padding 2.5)
+#(define staff-dynamics-padding 1.25)
+
+\layout {
+    \context {
+        \Score
+        \override StaffGrouper.staff-staff-spacing.basic-distance = #staff-staff-basic-distance
+        \override StaffGrouper.staff-staff-spacing.minimum-distance = #staff-staff-minimum-distance
+        \override StaffGrouper.staff-staff-spacing.padding = #staff-staff-padding
+        \override StaffGrouper.staff-staff-spacing.stretchability = #0
+    }
+
+    \context {
+        \Dynamics
+        \override VerticalAxisGroup.nonstaff-relatedstaff-spacing.padding = #staff-dynamics-padding
+    }
+}
+
 % Make ledger lines the same thickness as regular staff lines.
 \layout {
     \context {

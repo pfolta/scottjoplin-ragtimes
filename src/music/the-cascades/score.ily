@@ -26,7 +26,7 @@ the-cascades-score = \new PianoStaff <<
         | f''16[^( d''16 b'16 gs'16] \stemUp a'8) r8 |
         | \stemDown f''16[^( d''16 b'16 gs'16] \stemUp a'8) r8 |
         \tag #'layout {
-            | \change Staff = "LH" \shape #'((0 . -3) (6 . 3) (-6 . 2) (0 . -0.5)) Slur a,16[^(^\rh c16 ds16 fs16] a16[ c'16 ds'16 fs'16] |
+            | \change Staff = "LH" \shape #'((0 . -4.5) (6 . 3) (-6 . 2) (0 . -0.5)) Slur a,16[^(^\rh c16 ds16 fs16] a16[ c'16 ds'16 fs'16] |
             | \change Staff = "RH" a'16[ c''16 ds''16 fs''16] a''16[ c'''16 ds'''16 fs'''16)] |
         }
         \tag #'midi {
@@ -355,7 +355,7 @@ the-cascades-score = \new PianoStaff <<
         | gs16[^( b16 d'16 f'16] <c' e'>8) r8 |
         | gs16[^( b16 d'16 f'16] <c' e'>8) r8 |
         \tag #'layout {
-            | \shape #'((0 . 1) (6 . -3) (-3 . -2) (0 . 2)) Slur c,16[_(_\markup { \raise #-8 \lh } ds,16 fs,16 a,16] c16[ ds!16 fs!16 a16] |
+            | \shape #'((0 . 1) (6 . -3) (-3 . -1) (0 . 3.5)) Slur c,16[_(_\markup { \raise #-8 \lh } ds,16 fs,16 a,16] c16[ ds!16 fs!16 a16] |
             | \change Staff = "RH" c'16[ ds'16 fs'16 a'16] c''16[ ds''!16 fs''!16 a''16)] \change Staff = "LH" |
         }
         \tag #'midi {

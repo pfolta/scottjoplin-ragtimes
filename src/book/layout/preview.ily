@@ -21,6 +21,9 @@ preview-layout = \layout {
         \override SustainPedal.font-size = #(+ default-pedal-font-size (magnification->font-size preview-scale))
         \override SostenutoPedal.font-size = #(+ default-pedal-font-size (magnification->font-size preview-scale))
         \override UnaCordaPedal.font-size = #(+ default-pedal-font-size (magnification->font-size preview-scale))
+
+        % Scale padding around dynamics.
+        \override VerticalAxisGroup.nonstaff-relatedstaff-spacing.padding = #(* staff-dynamics-padding preview-scale)
     }
 
     \context {
@@ -33,9 +36,9 @@ preview-layout = \layout {
         \override MetronomeMark.font-size = #(magnification->font-size preview-scale)
 
         % Scale staff-to-staff vertical spacing.
-        \override StaffGrouper.staff-staff-spacing.basic-distance = #(* 9 preview-scale)
-        \override StaffGrouper.staff-staff-spacing.minimum-distance = #(* 7 preview-scale)
-        \override StaffGrouper.staff-staff-spacing.padding = #(* 1 preview-scale)
+        \override StaffGrouper.staff-staff-spacing.basic-distance = #(* staff-staff-basic-distance preview-scale)
+        \override StaffGrouper.staff-staff-spacing.minimum-distance = #(* staff-staff-minimum-distance preview-scale)
+        \override StaffGrouper.staff-staff-spacing.padding = #(* staff-staff-padding preview-scale)
     }
 
     \context {
