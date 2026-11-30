@@ -20,6 +20,8 @@ the-cascades-tagline = \markuplist { First published by \italic { John Stark & S
 the-cascades-source-label = \markuplist { Indiana University Sheet Music Collections }
 the-cascades-source-url = "https://purl.dlib.indiana.edu/iudl/lilly/devincent/LL-SDV-042058"
 
+the-cascades-tempo = 92
+
 the-cascades-header = \header {
     dedication = \markup \the-cascades-dedication
     title = \the-cascades-title

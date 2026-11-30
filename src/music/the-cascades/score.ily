@@ -8,7 +8,7 @@ the-cascades-score = \new PianoStaff <<
         \clef treble
 
         \tag #'layout { \tempo "Tempo di marcia" }
-        \tag #'midi { \tempo 4 = 90 }
+        \tag #'midi { \tempo 4 = \the-cascades-tempo }
 
         % Measure 1
         | \stemUp g'8 g'4 a'8 |
