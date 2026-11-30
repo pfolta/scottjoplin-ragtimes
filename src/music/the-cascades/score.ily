@@ -409,7 +409,7 @@ the-cascades-score = \new PianoStaff <<
         | \stemDown \tag #'layout { \change Staff = "RH" } g'8_\lh g'4 g'8 |
         | af'8 af'4 af'8 |
         | g'4 gf'4 |
-        | f'8 s8 \tag #'layout { \change Staff = "LH" } \stemUp <f, f>4^^ |
+        | f'8 s8 \tag #'layout { \showStaffSwitch \change Staff = "LH" } \stemUp <f, f>4^^ |
         | \section \key bf \major \repeat volta 2 { \stemDown <d d'>16[ <bf, bf>16 <a, a>16 <g, g>16] <f, f>16[ <bf, bf>16 <c c'>16 <cs cs'>16] |
 
         % Measure 44
