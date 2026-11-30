@@ -7,6 +7,8 @@
 
     \peacherine-rag-header
 
+    \noPageBreak
+
     \score {
         \keepWithTag #'layout {
             \peacherine-rag-score

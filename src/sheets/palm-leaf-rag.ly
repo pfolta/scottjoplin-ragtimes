@@ -15,6 +15,8 @@
     \bookpart {
         \pdf-two-page-left
 
+        \noPageBreak
+
         \score {
             \keepWithTag #'layout {
                 \palm-leaf-rag-score

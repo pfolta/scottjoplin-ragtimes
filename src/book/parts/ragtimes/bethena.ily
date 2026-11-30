@@ -7,6 +7,8 @@
 
     \bethena-header
 
+    \noPageBreak
+
     \score {
         \keepWithTag #'layout {
             \bethena-score

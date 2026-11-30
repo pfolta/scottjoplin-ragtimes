@@ -7,6 +7,8 @@
 
     \palm-leaf-rag-header
 
+    \noPageBreak
+
     \score {
         \keepWithTag #'layout {
             \palm-leaf-rag-score

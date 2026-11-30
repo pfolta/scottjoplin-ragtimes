@@ -7,6 +7,8 @@
 
     \maple-leaf-rag-header
 
+    \noPageBreak
+
     \score {
         \keepWithTag #'layout {
             \maple-leaf-rag-score

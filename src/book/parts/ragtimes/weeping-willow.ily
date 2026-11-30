@@ -7,6 +7,8 @@
 
     \weeping-willow-header
 
+    \noPageBreak
+
     \score {
         \keepWithTag #'layout {
             \weeping-willow-score

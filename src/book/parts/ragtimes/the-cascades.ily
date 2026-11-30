@@ -7,6 +7,8 @@
 
     \the-cascades-header
 
+    \noPageBreak
+
     \score {
         \keepWithTag #'layout {
             \the-cascades-score

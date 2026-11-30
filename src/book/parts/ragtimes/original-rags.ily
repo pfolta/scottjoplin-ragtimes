@@ -7,6 +7,8 @@
 
     \original-rags-header
 
+    \noPageBreak
+
     \score {
         \keepWithTag #'layout {
             \original-rags-score
