@@ -53,3 +53,18 @@ smufl-accent = \markup { \with-dimension #Y #'(0 . 0) { \ekm-char ##xE4A0 } }
         (make-with-string-transformer-markup
             (lambda (layout props str) (string-upcase str))
             arg)))
+
+% \quarter-note-metronome-mark
+% Typeset a quarter-note metronome mark (e.g. ♩ = 92).
+#(define-markup-command (quarter-note-metronome-mark layout props tempo) (number?)
+    (interpret-markup layout props
+        (make-concat-markup
+            (list
+                (make-translate-scaled-markup '(0 . 0.12)
+                    (make-fontsize-markup (magnification->font-size 1.4)
+                        (make-override-markup '(font-name . "Leland Text")
+                            ; metNoteQuarterUp
+                            ; https://smufl.formats.music/latest/tables/metronome-marks.html
+                            (make-char-markup #xECA5))))
+                " = "
+                (number->string tempo)))))

@@ -18,25 +18,23 @@
     \markup \abs-fontsize #10 {
         \two-columns \default-column-gap
         \column-lines {
-            \line \bold \italic { TODO: }
-            \justified-lines \italic {
-                Add an introductory section outlining the overall editorial
-                approach and conventions used in this book.
-            }
-
-            \line { \null }
-            \line { \null }
-            \line \bold \italic { TODO: }
-            \justified-lines \italic {
-                Refactor the notes for the individual rags to create more
-                naturally flowing columns and more pleasing line breaking.
-            }
-
-            \line { \null }
-            \line { \null }
-            \line \bold \italic { TODO: }
-            \justified-lines \italic {
-                Improve how sources and links are typeset.
+            \justified-lines {
+                Joplin’s basic tempo indication is \italic { Not fast } and he
+                frequently reinforced this instruction with an
+                additional printed caution: \italic { Don’t play this piece
+                fast. It is never right to play “ragtime” fast. } Other
+                common tempi include \italic { Tempo di marcia } (a
+                moderate tempo) and \italic { Slow march \concat { tempo \normal-text . } } Most of
+                Joplin’s pieces contain only a verbal tempo
+                indication, with no numerical metronome mark.
+                These editorial notes include suggested
+                metronome marks as a guide. Where available,
+                each suggestion is an estimate of Joshua Rifkin’s
+                tempo in his recording of the piece on one of the
+                \italic { Piano Rags by Scott Joplin } albums, rounded to the
+                nearest commonly used metronome mark. For
+                pieces not recorded by Rifkin, suggested tempi
+                follow his general approach.
             }
         }
         \column-lines {
@@ -117,6 +115,8 @@
                 \the-cascades-tagline
                 \bold Source: \concat { \with-url \the-cascades-source-url \line { \the-cascades-source-label } "." }
             }
+            \line { \null }
+            \line { \bold { Suggested tempo: } \quarter-note-metronome-mark #the-cascades-tempo }
             \line { \null }
             \the-cascades-edits
 
