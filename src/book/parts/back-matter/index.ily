@@ -34,6 +34,14 @@
 
             \line { \null }
             \line { \null }
+            \line \bold { E }
+
+            \fill-with-pattern #1 #RIGHT "."
+                \with-link #'ragtimes.elite-syncopations \elite-syncopations-index
+                \with-link #'ragtimes.elite-syncopations \page-ref #'ragtimes.elite-syncopations "000" "?"
+
+            \line { \null }
+            \line { \null }
             \line \bold { M }
 
             \fill-with-pattern #1 #RIGHT "."

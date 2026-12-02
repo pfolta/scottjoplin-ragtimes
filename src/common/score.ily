@@ -147,3 +147,24 @@ fermata-over-bar-line = {
 cue-note = {
     \once \override NoteHead.font-size = #-4
 }
+
+% Force render a clef change at the beginning of a score.
+% This needs to be applied to both staves to work properly, even if the clef
+% change only occurs in one staff.
+% See https://wiki.lilypond.community/wiki/Clef_change_at_the_beginning_of_a_piece_(alternative)
+force-clef-change = {
+    \tag #'layout {
+        \once\hideNotes\grace c64
+        \once\override Staff.Clef.X-extent = #'(1 . 2)
+    }
+}
+
+ottava-alta-without-end = {
+    \once \override Staff.OttavaBracket.edge-height = #'(0 . 0)
+    \ottava 1
+}
+
+ottava-alta-continued = {
+    \once \set Staff.ottavation = \markup \concat \normal-text { "(" \ekm-ottavation "8^va" ")" }
+    \ottava 1
+}

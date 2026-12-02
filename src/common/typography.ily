@@ -47,5 +47,8 @@
 % Use Leland as the SMuFL notation font.
 ekmFont = "Leland"
 
+% Draw l.v. ties like regular ties instead of using SMuFL glyphs for consistency.
+ekmUse = "- lv"
+
 % Cosmufl = Esmuflily + Ekmelily
 \include "vendor/lilypond/esmuflily/ly/cosmufl.ily"

@@ -38,6 +38,11 @@
                 }
 
                 \fill-line {
+                    \concat { \hspace #(to-staff-space 10 'mm) \with-link #'ragtimes.elite-syncopations { \elite-syncopations-title } }
+                    \with-link #'ragtimes.elite-syncopations { \page-ref #'ragtimes.elite-syncopations "000" "?" }
+                }
+
+                \fill-line {
                     \concat { \hspace #(to-staff-space 10 'mm) \with-link #'ragtimes.weeping-willow { \weeping-willow-title } }
                     \with-link #'ragtimes.weeping-willow { \page-ref #'ragtimes.weeping-willow "000" "?" }
                 }

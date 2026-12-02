@@ -1,0 +1,26 @@
+\version "2.26.0"
+\language "english"
+
+elite-syncopations-output-name = "Elite Syncopations"
+
+elite-syncopations-index = "Elite Syncopations"
+
+elite-syncopations-title = "Elite Syncopations"
+
+elite-syncopations-composer = "Scott Joplin"
+
+elite-syncopations-publication-publisher = "John Stark & Son"
+elite-syncopations-publication-place = "St. Louis, Mo."
+elite-syncopations-publication-year = "1902"
+
+elite-syncopations-tagline = \markuplist { First published by \italic { John Stark & Son } "(St. Louis," Mo.) in 1902. }
+
+elite-syncopations-tempo = 100
+
+elite-syncopations-header = \header {
+    title = \elite-syncopations-title
+
+    composer = \elite-syncopations-composer
+
+    tagline = \markup \elite-syncopations-tagline
+}

@@ -3,7 +3,7 @@
 
 \bookpart {
     \label #'ragtimes
-    \pdf-bookmark "ragtimes" "Ragtimes" #7
+    \pdf-bookmark "ragtimes" "Ragtimes" #8
 
     \paper {
         % Use the full page height and stretch the space between song previews.
@@ -34,8 +34,8 @@
         }
         \column-lines {
             \fill-line {
-                \with-link #'ragtimes.the-cascades { \uppercase \bold { \the-cascades-title } }
-                \with-link #'ragtimes.the-cascades { \page-ref #'ragtimes.the-cascades "000" "?" }
+                \with-link #'ragtimes.palm-leaf-rag { \uppercase \bold { \palm-leaf-rag-title } }
+                \with-link #'ragtimes.palm-leaf-rag { \page-ref #'ragtimes.palm-leaf-rag "000" "?" }
             }
         }
 
@@ -50,7 +50,7 @@
         }
         \column-lines {
             \score {
-                \the-cascades-preview
+                \palm-leaf-rag-preview
                 \layout { \preview-layout }
             }
         }
@@ -75,12 +75,12 @@
             \fill-line {
                 \column {
                     \table #'(-1 -1 -1 -1 -1) {
-                        \bold { "Form:" } AA BB CC DD
-                        \bold { "Keys:" } C  C  B♭ E♭
+                        \bold { "Form:" } AA BB CC AA
+                        \bold { "Keys:" } B♭ B♭ E♭ B♭
                     }
                 }
                 \right-column {
-                    \line { \the-cascades-publication-year }
+                    \line { \palm-leaf-rag-publication-year }
                 }
             }
         }
@@ -96,8 +96,8 @@
         }
         \column-lines {
             \fill-line {
-                \with-link #'ragtimes.bethena { \uppercase \bold { \bethena-title } }
-                \with-link #'ragtimes.bethena { \page-ref #'ragtimes.bethena "000" "?" }
+                \with-link #'ragtimes.the-cascades { \uppercase \bold { \the-cascades-title } }
+                \with-link #'ragtimes.the-cascades { \page-ref #'ragtimes.the-cascades "000" "?" }
             }
         }
 
@@ -112,7 +112,7 @@
         }
         \column-lines {
             \score {
-                \bethena-preview
+                \the-cascades-preview
                 \layout { \preview-layout }
             }
         }
@@ -136,6 +136,68 @@
         \column-lines {
             \fill-line {
                 \column {
+                    \table #'(-1 -1 -1 -1 -1) {
+                        \bold { "Form:" } AA BB CC DD
+                        \bold { "Keys:" } C  C  B♭ E♭
+                    }
+                }
+                \right-column {
+                    \line { \the-cascades-publication-year }
+                }
+            }
+        }
+    }
+
+    \markuplist \abs-fontsize #10 \override-lines #preview-table-padding {
+        \two-columns \default-column-gap
+        \column-lines {
+            \fill-line {
+                \with-link #'ragtimes.peacherine-rag { \uppercase \bold { \peacherine-rag-title } }
+                \with-link #'ragtimes.peacherine-rag { \page-ref #'ragtimes.peacherine-rag "000" "?" }
+            }
+        }
+        \column-lines {
+            \fill-line {
+                \with-link #'ragtimes.bethena { \uppercase \bold { \bethena-title } }
+                \with-link #'ragtimes.bethena { \page-ref #'ragtimes.bethena "000" "?" }
+            }
+        }
+
+        \preview-score-gap
+
+        \two-columns \default-column-gap
+        \column-lines {
+            \score {
+                \peacherine-rag-preview
+                \layout { \preview-layout }
+            }
+        }
+        \column-lines {
+            \score {
+                \bethena-preview
+                \layout { \preview-layout }
+            }
+        }
+
+        \preview-score-gap
+
+        \two-columns \default-column-gap
+        \column-lines {
+            \fill-line {
+                \column {
+                    \table #'(-1 -1 -1 -1 -1 -1) {
+                        \bold { "Form:" } AA BB A CC DD
+                        \bold { "Keys:" } E♭ B♭ E♭ A♭ A♭
+                    }
+                }
+                \right-column {
+                    \line { \peacherine-rag-publication-year }
+                }
+            }
+        }
+        \column-lines {
+            \fill-line {
+                \column {
                     \table #'(-1 -1 -1 -1 -1 -1 -1 -1) {
                         \bold { "Form:" } A BB A CC DD EE A
                         \bold { "Keys:" } G B♭ G F Bm D G
@@ -152,8 +214,8 @@
         \two-columns \default-column-gap
         \column-lines {
             \fill-line {
-                \with-link #'ragtimes.peacherine-rag { \uppercase \bold { \peacherine-rag-title } }
-                \with-link #'ragtimes.peacherine-rag { \page-ref #'ragtimes.peacherine-rag "000" "?" }
+                \with-link #'ragtimes.elite-syncopations { \uppercase \bold { \elite-syncopations-title } }
+                \with-link #'ragtimes.elite-syncopations { \page-ref #'ragtimes.elite-syncopations "000" "?" }
             }
         }
         \column-lines {
@@ -164,7 +226,7 @@
         \two-columns \default-column-gap
         \column-lines {
             \score {
-                \peacherine-rag-preview
+                \elite-syncopations-preview
                 \layout { \preview-layout }
             }
         }
@@ -179,11 +241,11 @@
                 \column {
                     \table #'(-1 -1 -1 -1 -1 -1) {
                         \bold { "Form:" } AA BB A CC DD
-                        \bold { "Keys:" } E♭ B♭ E♭ A♭ A♭
+                        \bold { "Keys:" } F F F B♭ B♭
                     }
                 }
                 \right-column {
-                    \line { \peacherine-rag-publication-year }
+                    \line { \elite-syncopations-publication-year }
                 }
             }
         }
@@ -227,49 +289,6 @@
                 }
                 \right-column {
                     \line { \weeping-willow-publication-year }
-                }
-            }
-        }
-        \column-lines {
-        }
-    }
-
-    \markuplist \abs-fontsize #10 \override-lines #preview-table-padding {
-        \two-columns \default-column-gap
-        \column-lines {
-            \fill-line {
-                \with-link #'ragtimes.palm-leaf-rag { \uppercase \bold { \palm-leaf-rag-title } }
-                \with-link #'ragtimes.palm-leaf-rag { \page-ref #'ragtimes.palm-leaf-rag "000" "?" }
-            }
-        }
-        \column-lines {
-        }
-
-        \preview-score-gap
-
-        \two-columns \default-column-gap
-        \column-lines {
-            \score {
-                \palm-leaf-rag-preview
-                \layout { \preview-layout }
-            }
-        }
-        \column-lines {
-        }
-
-        \preview-score-gap
-
-        \two-columns \default-column-gap
-        \column-lines {
-            \fill-line {
-                \column {
-                    \table #'(-1 -1 -1 -1 -1) {
-                        \bold { "Form:" } AA BB CC AA
-                        \bold { "Keys:" } B♭ B♭ E♭ B♭
-                    }
-                }
-                \right-column {
-                    \line { \palm-leaf-rag-publication-year }
                 }
             }
         }

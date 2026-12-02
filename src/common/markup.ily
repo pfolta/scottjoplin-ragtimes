@@ -33,6 +33,9 @@ dim = \tweak DynamicText.self-alignment-X #LEFT
     #(make-dynamic-script
         (markup #:normal-text #:italic "dim."))
 
+% Repeat 8va
+repeat-ottava-alta = \markup \concat { \normal-text "Repeat " \ekm-ottavation "8^va" }
+
 % Define markups for using left and right hand.
 lh = \markup { \italic "l.h." }
 rh = \markup { \italic "r.h." }
