@@ -7,8 +7,6 @@ peacherine-rag-index = "Peacherine Rag"
 
 peacherine-rag-title = "Peacherine Rag"
 
-peacherine-rag-composer = "Scott Joplin"
-
 peacherine-rag-publication-publisher = "John Stark & Son"
 peacherine-rag-publication-place = "St. Louis, Mo."
 peacherine-rag-publication-year = "1901"
@@ -19,9 +17,13 @@ peacherine-rag-source-label = \markuplist { Library of Congress }
 peacherine-rag-source-url = "https://www.loc.gov/item/2023864255/"
 
 peacherine-rag-header = \header {
-    title = \peacherine-rag-title
+    title = \markup \column-lines {
+        \line { \peacherine-rag-title }
+    }
 
-    composer = \peacherine-rag-composer
+    composer = \markup \column-lines {
+        \line { \scott-joplin }
+    }
 
     tagline = \markup \peacherine-rag-tagline
 }

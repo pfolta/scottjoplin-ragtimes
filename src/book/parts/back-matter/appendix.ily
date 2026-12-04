@@ -12,7 +12,9 @@
     }
 
     \header {
-        title = "Appendix"
+        title = \markup \column-lines {
+            \line { "Appendix" }
+        }
     }
 
     \markup \null

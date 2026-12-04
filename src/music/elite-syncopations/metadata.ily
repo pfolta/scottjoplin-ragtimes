@@ -7,8 +7,6 @@ elite-syncopations-index = "Elite Syncopations"
 
 elite-syncopations-title = "Elite Syncopations"
 
-elite-syncopations-composer = "Scott Joplin"
-
 elite-syncopations-publication-publisher = "John Stark & Son"
 elite-syncopations-publication-place = "St. Louis, Mo."
 elite-syncopations-publication-year = "1902"
@@ -21,9 +19,13 @@ elite-syncopations-source-url = "https://digitalcollections-baylor.quartexcollec
 elite-syncopations-tempo = 100
 
 elite-syncopations-header = \header {
-    title = \elite-syncopations-title
+    title = \markup \column-lines {
+        \line { \elite-syncopations-title }
+    }
 
-    composer = \elite-syncopations-composer
+    composer = \markup \column-lines {
+        \line { \scott-joplin }
+    }
 
     tagline = \markup \elite-syncopations-tagline
 }

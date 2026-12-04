@@ -7,8 +7,6 @@ original-rags-index = "Original Rags"
 
 original-rags-title = "Original Rags"
 
-original-rags-composer = "Scott Joplin"
-
 original-rags-publication-publisher = "Carl Hoffman"
 original-rags-publication-place = "Kansas City, Mo."
 original-rags-publication-year = "1899"
@@ -19,9 +17,13 @@ original-rags-source-label = \markuplist { Duke University }
 original-rags-source-url = "https://idn.duke.edu/ark:/87924/r44j0g596"
 
 original-rags-header = \header {
-    title = \original-rags-title
+    title = \markup \column-lines {
+        \line { \original-rags-title }
+    }
 
-    composer = \original-rags-composer
+    composer = \markup \column-lines {
+        \line { \scott-joplin }
+    }
 
     tagline = \markup \original-rags-tagline
 }

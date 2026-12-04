@@ -12,7 +12,9 @@
     }
 
     \header {
-        title = "Editorial Notes"
+        title = \markup \column-lines {
+            \line { "Editorial Notes" }
+        }
     }
 
     \markup \abs-fontsize #10 {

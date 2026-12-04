@@ -12,7 +12,9 @@
     }
 
     \header {
-        title = "Index"
+        title = \markup \column-lines {
+            \line { "Index" }
+        }
     }
 
     \markup \abs-fontsize #10 {

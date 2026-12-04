@@ -7,9 +7,6 @@ weeping-willow-index = "Weeping Willow"
 
 weeping-willow-dedication = \markuplist { Respectfully Dedicated to the “Pawnee Club”, "St. Louis," Mo. }
 weeping-willow-title = "Weeping Willow"
-weeping-willow-subtitle = \markuplist { A Ragtime Two-Step }
-
-weeping-willow-composer = "Scott Joplin"
 
 weeping-willow-publication-publisher = "Val. A. Reis Music Co."
 weeping-willow-publication-place = "St. Louis, Mo."
@@ -21,11 +18,21 @@ weeping-willow-source-label = \markuplist { Library of Congress }
 weeping-willow-source-url = "https://www.loc.gov/item/2023864270/"
 
 weeping-willow-header = \header {
-    dedication = \markup \weeping-willow-dedication
-    title = \weeping-willow-title
-    subtitle = \markup \weeping-willow-subtitle
+    dedication = \markup \column-lines {
+        \line { \weeping-willow-dedication }
+    }
 
-    composer = \weeping-willow-composer
+    title = \markup \column-lines {
+        \line { \weeping-willow-title }
+    }
+
+    subtitle = \markup \column-lines {
+        \line { "A Ragtime Two-Step" }
+    }
+
+    composer = \markup \column-lines {
+        \line { \scott-joplin }
+    }
 
     tagline = \markup { \weeping-willow-tagline }
 }

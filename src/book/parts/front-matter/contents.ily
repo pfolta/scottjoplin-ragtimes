@@ -11,7 +11,9 @@
     }
 
     \header {
-        title = "Contents"
+        title = \markup \column-lines {
+            \line { "Contents" }
+        }
     }
 
     \markup \abs-fontsize #10 {

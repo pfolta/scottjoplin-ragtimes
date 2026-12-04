@@ -17,7 +17,9 @@
     }
 
     \header {
-        title = "Ragtimes"
+        title = \markup \column-lines {
+            \line { "Ragtimes" }
+        }
     }
 
     \markup \null

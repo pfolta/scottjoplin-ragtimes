@@ -7,9 +7,6 @@ the-cascades-index = "Cascades, The"
 
 the-cascades-dedication = \markuplist { Respectfully Dedicated to Kimball and Donovan, Banjoists }
 the-cascades-title = "The Cascades"
-the-cascades-subtitle = \markuplist { A Rag }
-
-the-cascades-composer = "Scott Joplin"
 
 the-cascades-publication-publisher = "John Stark & Son"
 the-cascades-publication-place = "St. Louis, Mo."
@@ -23,11 +20,21 @@ the-cascades-source-url = "https://purl.dlib.indiana.edu/iudl/lilly/devincent/LL
 the-cascades-tempo = 92
 
 the-cascades-header = \header {
-    dedication = \markup \the-cascades-dedication
-    title = \the-cascades-title
-    subtitle = \markup \the-cascades-subtitle
+    dedication = \markup \column-lines {
+        \line { \the-cascades-dedication }
+    }
 
-    composer = \the-cascades-composer
+    title = \markup \column-lines {
+        \line { \the-cascades-title }
+    }
+
+    subtitle = \markup \column-lines {
+        \line { "A Rag" }
+    }
+
+    composer = \markup \column-lines {
+        \line { \scott-joplin }
+    }
 
     tagline = \markup \the-cascades-tagline
 }
