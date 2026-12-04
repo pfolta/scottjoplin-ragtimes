@@ -23,42 +23,42 @@
                 }
 
                 \fill-line {
-                    \concat { \hspace #(to-staff-space 10 'mm) \with-link #'ragtimes.original-rags { \original-rags-title } }
+                    \concat { \paragraph-indent \with-link #'ragtimes.original-rags { \original-rags-title } }
                     \with-link #'ragtimes.original-rags { \page-ref #'ragtimes.original-rags "000" "?" }
                 }
 
                 \fill-line {
-                    \concat { \hspace #(to-staff-space 10 'mm) \with-link #'ragtimes.maple-leaf-rag { \maple-leaf-rag-title } }
+                    \concat { \paragraph-indent \with-link #'ragtimes.maple-leaf-rag { \maple-leaf-rag-title } }
                     \with-link #'ragtimes.maple-leaf-rag { \page-ref #'ragtimes.maple-leaf-rag "000" "?" }
                 }
 
                 \fill-line {
-                    \concat { \hspace #(to-staff-space 10 'mm) \with-link #'ragtimes.peacherine-rag { \peacherine-rag-title } }
+                    \concat { \paragraph-indent \with-link #'ragtimes.peacherine-rag { \peacherine-rag-title } }
                     \with-link #'ragtimes.peacherine-rag { \page-ref #'ragtimes.peacherine-rag "000" "?" }
                 }
 
                 \fill-line {
-                    \concat { \hspace #(to-staff-space 10 'mm) \with-link #'ragtimes.elite-syncopations { \elite-syncopations-title } }
+                    \concat { \paragraph-indent \with-link #'ragtimes.elite-syncopations { \elite-syncopations-title } }
                     \with-link #'ragtimes.elite-syncopations { \page-ref #'ragtimes.elite-syncopations "000" "?" }
                 }
 
                 \fill-line {
-                    \concat { \hspace #(to-staff-space 10 'mm) \with-link #'ragtimes.weeping-willow { \weeping-willow-title } }
+                    \concat { \paragraph-indent \with-link #'ragtimes.weeping-willow { \weeping-willow-title } }
                     \with-link #'ragtimes.weeping-willow { \page-ref #'ragtimes.weeping-willow "000" "?" }
                 }
 
                 \fill-line {
-                    \concat { \hspace #(to-staff-space 10 'mm) \with-link #'ragtimes.palm-leaf-rag { \palm-leaf-rag-title } }
+                    \concat { \paragraph-indent \with-link #'ragtimes.palm-leaf-rag { \palm-leaf-rag-title } }
                     \with-link #'ragtimes.palm-leaf-rag { \page-ref #'ragtimes.palm-leaf-rag "000" "?" }
                 }
 
                 \fill-line {
-                    \concat { \hspace #(to-staff-space 10 'mm) \with-link #'ragtimes.the-cascades { \the-cascades-title } }
+                    \concat { \paragraph-indent \with-link #'ragtimes.the-cascades { \the-cascades-title } }
                     \with-link #'ragtimes.the-cascades { \page-ref #'ragtimes.the-cascades "000" "?" }
                 }
 
                 \fill-line {
-                    \concat { \hspace #(to-staff-space 10 'mm) \with-link #'ragtimes.bethena { \bethena-title } }
+                    \concat { \paragraph-indent \with-link #'ragtimes.bethena { \bethena-title } }
                     \with-link #'ragtimes.bethena { \page-ref #'ragtimes.bethena "000" "?" }
                 }
 
@@ -70,7 +70,7 @@
                 }
 
                 \fill-line {
-                    \concat { \hspace #(to-staff-space 10 'mm) \with-link #'appendix.editorial-notes { "Editorial Notes" } }
+                    \concat { \paragraph-indent \with-link #'appendix.editorial-notes { "Editorial Notes" } }
                     \with-link #'appendix.editorial-notes { \page-ref #'appendix.editorial-notes "000" "?" }
                 }
 

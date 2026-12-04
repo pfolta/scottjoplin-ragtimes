@@ -24,17 +24,17 @@
                 additional printed caution: \italic { Don’t play this piece
                 fast. It is never right to play “ragtime” fast. } Other
                 common tempi include \italic { Tempo di marcia } (a
-                moderate tempo) and \italic { Slow march \concat { tempo \normal-text . } } Most of
-                Joplin’s pieces contain only a verbal tempo
-                indication, with no numerical metronome mark.
-                These editorial notes include suggested
+                moderate tempo) and \italic { Slow march \concat { tempo \normal-text . } }
+            }
+            \justified-lines {
+                \paragraph-indent Most of Joplin’s pieces contain only a verbal
+                tempo indication, with no numerical metronome
+                mark. These editorial notes include suggested
                 metronome marks as a guide. Where available,
-                each suggestion is an estimate of Joshua Rifkin’s
+                the suggestion is based on an estimate of Joshua Rifkin’s
                 tempo in his recording of the piece on one of the
                 \italic { Piano Rags by Scott Joplin } albums, rounded to the
-                nearest commonly used metronome mark. For
-                pieces not recorded by Rifkin, suggested tempi
-                follow his general approach.
+                nearest commonly used metronome mark.
             }
         }
         \column-lines {

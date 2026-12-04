@@ -21,6 +21,8 @@
     property-defaults.fonts.serif = "Edwin"
 }
 
+paragraph-indent = \markup { \hspace #(to-staff-space 5 'mm) }
+
 % Use Edwin Bold as the font for volta bracket numbers.
 \layout {
     \context {
