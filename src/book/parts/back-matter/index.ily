@@ -33,6 +33,9 @@
             \fill-with-pattern #1 #RIGHT "."
                 \with-link #'ragtimes.the-cascades \the-cascades-index
                 \with-link #'ragtimes.the-cascades \page-ref #'ragtimes.the-cascades "000" "?"
+            \fill-with-pattern #1 #RIGHT "."
+                \with-link #'ragtimes.cleopha \cleopha-index
+                \with-link #'ragtimes.cleopha \page-ref #'ragtimes.cleopha "000" "?"
 
             \line { \null }
             \line { \null }

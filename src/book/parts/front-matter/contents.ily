@@ -40,6 +40,11 @@
                 }
 
                 \fill-line {
+                    \concat { \paragraph-indent \with-link #'ragtimes.cleopha { \cleopha-title } }
+                    \with-link #'ragtimes.cleopha { \page-ref #'ragtimes.cleopha "000" "?" }
+                }
+
+                \fill-line {
                     \concat { \paragraph-indent \with-link #'ragtimes.elite-syncopations { \elite-syncopations-title } }
                     \with-link #'ragtimes.elite-syncopations { \page-ref #'ragtimes.elite-syncopations "000" "?" }
                 }
