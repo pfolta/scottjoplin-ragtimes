@@ -411,7 +411,7 @@ cleopha-score = \new PianoStaff <<
             { | \stemDown <bf, bf>8 r8 <d d'>8[ <df df'>8] | }
         }}
         | \section \repeat volta 2 { <c c'>8[ <f a ef'>8] f,8[ <f c' ef'>8] |
-        | a,8[ <f? c' ef'>8] f,8[ <f a ef'>8] |
+        | a,8[ <f! c' ef'>8] f,8[ <f a ef'>8] |
         | bf,8[ <f bf d'>8] f,8[ <f bf d'>8] |
 
         % Measure 75
@@ -423,7 +423,7 @@ cleopha-score = \new PianoStaff <<
 
         % Measure 80
         | <c c'>8[ <f a ef'>8] f,8[ <f c' ef'>8] |
-        | a,8[ <f? c' ef'>8] f,8[ <f a ef'>8] |
+        | a,8[ <f! c' ef'>8] f,8[ <f a ef'>8] |
         | bf,8[ <f bf d'>8] f,8[ <f bf d'>8] |
         | <bf, bf>8[ <af, af>8] \stemUp <g, g>8[ <f, f>8] |
 
