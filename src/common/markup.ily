@@ -23,7 +23,7 @@ p-then-f = \tweak DynamicText.self-alignment-X #LEFT
 
 p-f = \tweak DynamicText.self-alignment-X #LEFT
     #(make-dynamic-script
-        (markup #:concat (#:ekm-dynamic "p" #:normal-text #:italic " / " #:ekm-dynamic "f")))
+        (markup #:concat (#:ekm-dynamic "p" #:normal-text #:italic " – " #:ekm-dynamic "f")))
 
 f-stacc = \tweak DynamicText.self-alignment-X #LEFT
     #(make-dynamic-script
