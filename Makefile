@@ -61,7 +61,11 @@ check-deps:
 		fi; \
 	done; \
 	\
-	version=$$("$$(command -v "$(LILYPOND)")" --version | sed -n '1s/.*LilyPond \([0-9][0-9.]*\).*/\1/p'); \
+	if lilypond_path=$$(command -v "$(LILYPOND)"); then \
+		version=$$("$$lilypond_path" --version | sed -n '1s/.*LilyPond \([0-9][0-9.]*\).*/\1/p'); \
+	else \
+		version=; \
+	fi; \
 	if [ "$$version" = "$(LILYPOND_VERSION)" ]; then \
 		printf '  ✓ LilyPond version: %s\n' "$$version"; \
 	else \
