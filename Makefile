@@ -29,21 +29,21 @@ DEPENDENCIES := "$(LILYPOND)" \
 .NOTPARALLEL:
 
 .PHONY: default
-default: build-book build-sheets dist
+default: book sheets dist
 
-.PHONY: build-book
-build-book: check-deps
+.PHONY: book
+book: check-deps
 	@mkdir -p "$(BUILD_BOOK_DIR)"
 	@$(LILYPOND_CMD) -o "$(BUILD_BOOK_DIR)" "$(SRC_BOOK)"
 
-.PHONY: build-sheet
-build-sheet: check-deps
+.PHONY: sheet
+sheet: check-deps
 	$(if $(filter $(SHEET),$(SHEETS)),,$(error Unknown SHEET '$(SHEET)'. Available sheets: $(SHEETS)))
 	@mkdir -p "$(BUILD_SHEETS_DIR)"
 	@$(LILYPOND_CMD) -o "$(BUILD_SHEETS_DIR)" "$(SRC_SHEETS_DIR)/$(SHEET).ly"
 
-.PHONY: build-sheets
-build-sheets: check-deps
+.PHONY: sheets
+sheets: check-deps
 	@mkdir -p "$(BUILD_SHEETS_DIR)"
 	@$(foreach sheet,$(SHEETS),$(LILYPOND_CMD) -o "$(BUILD_SHEETS_DIR)" "$(SRC_SHEETS_DIR)/$(sheet).ly" &&) :
 
@@ -103,14 +103,13 @@ help:
 	@printf '%s\n' \
 		'USAGE' \
 		'  make                             Build and package the book, all sheet music and MIDI files (default)' \
-		'  make build-book                  Build the "Scott Joplin: Ragtimes" book' \
-		'  make build-sheet SHEET=<name>    Build one sheet' \
-		'  make build-sheets                Build all sheets' \
+		'  make book                        Build the "Scott Joplin: Ragtimes" book' \
+		'  make sheet SHEET=<name>          Build one sheet' \
+		'  make sheets                      Build all sheets' \
 		'  make check-deps                  Check required dependencies' \
 		'  make clean                       Remove build output' \
 		'  make dist                        Package existing book, sheet music and MIDI files' \
 		'  make help                        Show this help message' \
-		'  make list-sheets                 List available sheets' \
 		'' \
 		'OPTIONS' \
 		'  BUILD_DIR=<path>                 Specify the build directory (default: ./build)' \
@@ -118,12 +117,8 @@ help:
 		'' \
 		'EXAMPLES' \
 		'  make LILYPOND=/opt/homebrew/bin/lilypond' \
-		'  make build-book LILYPOND=/opt/homebrew/bin/lilypond' \
-		'  make build-sheet SHEET=bethena' \
+		'  make book LILYPOND=/opt/homebrew/bin/lilypond' \
+		'  make sheet SHEET=bethena' \
 		'' \
 		'AVAILABLE SHEETS'
 	@printf '  %s\n' $(SHEETS)
-
-.PHONY: list-sheets
-list-sheets:
-	@printf '%s\n' $(SHEETS)
