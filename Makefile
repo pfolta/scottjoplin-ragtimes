@@ -16,9 +16,9 @@ LILYPOND_VERSION := 2.26.0
 LILYPOND_CMD := "$(LILYPOND)" \
 	-dwarning-as-error \
 	-dno-point-and-click \
-	-I "$$(pwd)" \
-	-I "$$(pwd)/vendor/lilypond/ekmelily/ly" \
-	-I "$$(pwd)/vendor/lilypond/esmuflily/ly"
+	-I "$(CURDIR)" \
+	-I "$(CURDIR)/vendor/lilypond/ekmelily/ly" \
+	-I "$(CURDIR)/vendor/lilypond/esmuflily/ly"
 
 # Required external commands.
 DEPENDENCIES := "$(LILYPOND)" \
