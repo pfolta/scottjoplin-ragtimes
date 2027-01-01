@@ -28,8 +28,11 @@ DEPENDENCIES := "$(LILYPOND)" \
 # Disable parallel execution, even when make is invoked with -j.
 .NOTPARALLEL:
 
-.PHONY: default
-default: book sheets dist
+# Build everything when make is invoked without a target.
+.DEFAULT_GOAL := all
+
+.PHONY: all
+all: book sheets dist
 
 .PHONY: book
 book: check-deps
